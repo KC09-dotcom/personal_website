@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>My Gallery</title>
+
+	<style>
+		body
+		{
+			background-image: url( picture/p.jpeg);
+			background-repeat: no-repeat;
+			background-size: cover;
+			background-position: center;
+			height: 1080px;
+		}
+		h3
+		{
+			color: #35C8B4;
+			font-family: Garamond;
+			text-align: center;
+			font-size: 50px;
+		}
+		p
+		{
+			font-family: Tahoma;
+			text-align: center;
+			font-size: 15px;
+			color: #35C8B4;
+		}
+        .gallery-container 
+        {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .gallery-container 
+        img 
+        {
+            width: 85%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 18px;
+            border: 5px solid #0B3D3E;
+            transition: 0.3s;
+        }
+
+        .gallery-container 
+        img:hover
+        {
+            transform: scale(1.04);
+            border-color: #E7FBFA;
+        }
+        a:link, a:visited
+		{
+			color: #021325;
+			background-color: #2EC4B6;
+			text-decoration: none;
+			text-align: center;
+			padding: 15px;
+			display: inline-block;
+			border-radius: 15px;
+		}
+
+		a:hover, a:active
+		{
+			color: brown;
+			background-color: lemonchiffon;
+		}
+	</style>
+</head>
+<body>
+
+	<center>
+	<a href="publish.html"> Home</a>
+	<a href="aboutme.html"> About Me</a>
+	<a href="education.html"> Education</a>
+	<a href="galery.html"> Galery </a>
+	<a href="contact.html"> Contact Me </a>
+	</center><br>
+
+	<h3> A Collection of Memories</h3>
+
+	<section id="gallery">
+        <div class="gallery-container">
+            <img src="picture/f6.jpg" alt="Family Picture">
+            <img src="picture/f2.jpg" alt="Friends 1">
+            <img src="picture/f3.jpg" alt="Friends 2">
+            <img src="picture/f4.jpg" alt="Friends 3">
+            <img src="picture/cat2.jpg" alt="Cat Family">
+            <img src="picture/f5.jpg" alt="Friends 4">
+        </div>
+    </section>
+
+</body>
+</html>
